@@ -57,8 +57,8 @@ search-project/
 
 The code is split into two modules to separate concerns:
 
-- **main.py** - Handles user interaction and presentation (the REPL loop, rich formatting, table display). Tested manually or with integration tests.
-- **search.py** - Handles data operations (loading CSV, search logic). Easy to unit test with no UI dependencies.
+- **main.py** - Handles user interaction and presentation: the REPL loop, category-colored table output using rich. Tested manually or with integration tests.
+- **search.py** - Handles data loading and semantic search using sentence-transformers. Embeds product names at startup and finds similar items via cosine similarity. Easy to unit test with no UI dependencies.
 - **tests/** - Conventional location for pytest. Contains unit tests for the search logic.
 
 ## Data

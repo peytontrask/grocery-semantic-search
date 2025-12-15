@@ -74,3 +74,26 @@ The project includes a dataset of 250 grocery items in `data/grocery_items.csv` 
 - Snacks
 - Beverages
 - Frozen Foods
+
+## Development Journey
+
+This project was built iteratively with AI assistance (Claude), with a focus on understanding each decision:
+
+### Tooling Setup
+- **uv** for fast Python package management (`uv add`, `uv sync`, `uv run`)
+- **Makefile** for common commands: `make run`, `make test`, `make lint`, `make format`
+- **ruff** for linting and formatting (replaces flake8, black, isort)
+- **pytest + pytest-cov** for testing with coverage reports
+- **VS Code integration** via `.vscode/settings.json` to auto-activate the virtual environment
+
+### Architecture Decisions
+- **Two-file structure** (`main.py` + `search.py`) chosen over a `src/` folder for simplicity at this project size
+- **Separation of concerns**: UI/presentation in `main.py`, pure logic in `search.py` for testability
+- **Semantic search** using sentence-transformers instead of keyword matching, enabling queries like "fruit" to find "Bananas"
+- **Pre-computed embeddings** at startup for fast search response in the REPL
+
+### Key Patterns
+- `Path(__file__).parent` for reliable file paths regardless of working directory
+- Category-to-color mapping for visually distinguishing product types in output
+- `top_k` parameter following the k-nearest neighbors convention
+- Minimal unit tests covering core search logic only, with intentional gaps documented in `tests/README.md`

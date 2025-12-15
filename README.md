@@ -43,6 +43,23 @@ uv run python main.py
 
 Enter a food-related search term when prompted to find matching items in the grocery database.
 
+## Project Structure
+
+```
+search-project/
+├── main.py      # Entry point, REPL loop, display logic
+├── search.py    # Data loading and search functions
+└── data/
+    └── grocery_items.csv
+```
+
+The code is split into two modules to separate concerns:
+
+- **main.py** - Handles user interaction and presentation (the REPL loop, rich formatting, table display)
+- **search.py** - Handles data operations (loading CSV, search logic)
+
+This separation keeps the search logic reusable and testable independent of any display code.
+
 ## Data
 
 The project includes a dataset of 250 grocery items in `data/grocery_items.csv` with the following categories:

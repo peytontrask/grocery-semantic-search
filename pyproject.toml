@@ -1,7 +1,7 @@
 [project]
 name = "search-project"
 version = "0.1.0"
-description = "Add your description here"
+description = "A CLI tool for semantic grocery search using sentence-transformers"
 readme = "README.md"
 requires-python = ">=3.13"
 dependencies = [

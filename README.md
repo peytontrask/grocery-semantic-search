@@ -49,16 +49,17 @@ Enter a food-related search term when prompted to find matching items in the gro
 search-project/
 ├── main.py      # Entry point, REPL loop, display logic
 ├── search.py    # Data loading and search functions
+├── tests/       # Unit tests
+│   └── test_search.py
 └── data/
     └── grocery_items.csv
 ```
 
 The code is split into two modules to separate concerns:
 
-- **main.py** - Handles user interaction and presentation (the REPL loop, rich formatting, table display)
-- **search.py** - Handles data operations (loading CSV, search logic)
-
-This separation keeps the search logic reusable and testable independent of any display code.
+- **main.py** - Handles user interaction and presentation (the REPL loop, rich formatting, table display). Tested manually or with integration tests.
+- **search.py** - Handles data operations (loading CSV, search logic). Easy to unit test with no UI dependencies.
+- **tests/** - Conventional location for pytest. Contains unit tests for the search logic.
 
 ## Data
 

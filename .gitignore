@@ -14,3 +14,7 @@ wheels/
 
 # Coverage
 .coverage
+
+# Caches
+.pytest_cache/
+.ruff_cache/

@@ -6,6 +6,7 @@ readme = "README.md"
 requires-python = ">=3.13"
 dependencies = [
     "rich>=14.2.0",
+    "sentence-transformers>=5.2.0",
 ]
 
 [dependency-groups]

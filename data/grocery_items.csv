@@ -1,0 +1,251 @@
+id,product_name,category,aisle
+1,Bananas,Produce,14
+2,Apples (Gala),Produce,7
+3,Oranges,Produce,19
+4,Strawberries,Produce,3
+5,Blueberries,Produce,11
+6,Grapes (Red Seedless),Produce,16
+7,Lemons,Produce,2
+8,Avocados,Produce,8
+9,Tomatoes,Produce,20
+10,Russet Potatoes,Produce,5
+11,Yellow Onions,Produce,13
+12,Garlic,Produce,1
+13,Carrots,Produce,17
+14,Celery,Produce,9
+15,Broccoli,Produce,4
+16,Spinach,Produce,12
+17,Romaine Lettuce,Produce,18
+18,Cucumbers,Produce,6
+19,Bell Peppers (Red),Produce,15
+20,Zucchini,Produce,10
+21,Mushrooms (White),Produce,3
+22,Sweet Potatoes,Produce,19
+23,Green Beans,Produce,7
+24,Asparagus,Produce,14
+25,Cilantro,Produce,2
+26,Basil,Produce,11
+27,Jalapeños,Produce,16
+28,Limes,Produce,8
+29,Mangoes,Produce,20
+30,Watermelon,Produce,5
+31,Whole Milk,Dairy & Eggs,12
+32,2% Milk,Dairy & Eggs,4
+33,Skim Milk,Dairy & Eggs,17
+34,Heavy Cream,Dairy & Eggs,9
+35,Half & Half,Dairy & Eggs,1
+36,Salted Butter,Dairy & Eggs,15
+37,Unsalted Butter,Dairy & Eggs,6
+38,Large Eggs,Dairy & Eggs,18
+39,Greek Yogurt (Plain),Dairy & Eggs,13
+40,Greek Yogurt (Vanilla),Dairy & Eggs,10
+41,Sour Cream,Dairy & Eggs,3
+42,Cream Cheese,Dairy & Eggs,19
+43,Cheddar Cheese (Sharp),Dairy & Eggs,7
+44,Mozzarella Cheese (Shredded),Dairy & Eggs,14
+45,Parmesan Cheese,Dairy & Eggs,2
+46,Swiss Cheese (Sliced),Dairy & Eggs,11
+47,American Cheese (Sliced),Dairy & Eggs,16
+48,Cottage Cheese,Dairy & Eggs,8
+49,Ricotta Cheese,Dairy & Eggs,20
+50,Feta Cheese,Dairy & Eggs,5
+51,Almond Milk,Dairy & Eggs,12
+52,Oat Milk,Dairy & Eggs,4
+53,Coffee Creamer (French Vanilla),Dairy & Eggs,17
+54,Whipped Cream,Dairy & Eggs,9
+55,String Cheese,Dairy & Eggs,1
+56,Chicken Breast (Boneless),Meat & Seafood,15
+57,Chicken Thighs,Meat & Seafood,6
+58,Ground Beef (80/20),Meat & Seafood,18
+59,Ground Turkey,Meat & Seafood,13
+60,Ribeye Steak,Meat & Seafood,10
+61,Sirloin Steak,Meat & Seafood,3
+62,Pork Chops,Meat & Seafood,19
+63,Bacon,Meat & Seafood,7
+64,Ham (Sliced Deli),Meat & Seafood,14
+65,Turkey (Sliced Deli),Meat & Seafood,2
+66,Italian Sausage,Meat & Seafood,11
+67,Breakfast Sausage Links,Meat & Seafood,16
+68,Hot Dogs,Meat & Seafood,8
+69,Salmon Fillets,Meat & Seafood,20
+70,Tilapia Fillets,Meat & Seafood,5
+71,Shrimp (Raw Peeled),Meat & Seafood,12
+72,Cod Fillets,Meat & Seafood,4
+73,Crab Meat,Meat & Seafood,17
+74,Ground Pork,Meat & Seafood,9
+75,Lamb Chops,Meat & Seafood,1
+76,Rotisserie Chicken,Meat & Seafood,15
+77,Pepperoni,Meat & Seafood,6
+78,Salami,Meat & Seafood,18
+79,Prosciutto,Meat & Seafood,13
+80,Chicken Wings,Meat & Seafood,10
+81,White Bread,Bread & Bakery,3
+82,Whole Wheat Bread,Bread & Bakery,19
+83,Sourdough Bread,Bread & Bakery,7
+84,French Baguette,Bread & Bakery,14
+85,Hamburger Buns,Bread & Bakery,2
+86,Hot Dog Buns,Bread & Bakery,11
+87,English Muffins,Bread & Bakery,16
+88,Bagels (Plain),Bread & Bakery,8
+89,Croissants,Bread & Bakery,20
+90,Tortillas (Flour),Bread & Bakery,5
+91,Tortillas (Corn),Bread & Bakery,12
+92,Pita Bread,Bread & Bakery,4
+93,Ciabatta Rolls,Bread & Bakery,17
+94,Dinner Rolls,Bread & Bakery,9
+95,Cinnamon Rolls,Bread & Bakery,1
+96,Donuts (Glazed),Bread & Bakery,15
+97,Muffins (Blueberry),Bread & Bakery,6
+98,Banana Bread,Bread & Bakery,18
+99,Sandwich Wraps,Bread & Bakery,13
+100,Naan Bread,Bread & Bakery,10
+101,All-Purpose Flour,Pantry Staples,3
+102,Granulated Sugar,Pantry Staples,19
+103,Brown Sugar,Pantry Staples,7
+104,Olive Oil,Pantry Staples,14
+105,Vegetable Oil,Pantry Staples,2
+106,Canola Oil,Pantry Staples,11
+107,White Rice,Pantry Staples,16
+108,Brown Rice,Pantry Staples,8
+109,Pasta (Spaghetti),Pantry Staples,20
+110,Pasta (Penne),Pantry Staples,5
+111,Pasta (Fettuccine),Pantry Staples,12
+112,Chicken Broth,Pantry Staples,4
+113,Beef Broth,Pantry Staples,17
+114,Canned Tomatoes (Diced),Pantry Staples,9
+115,Tomato Sauce,Pantry Staples,1
+116,Tomato Paste,Pantry Staples,15
+117,Black Beans (Canned),Pantry Staples,6
+118,Kidney Beans (Canned),Pantry Staples,18
+119,Chickpeas (Canned),Pantry Staples,13
+120,Corn (Canned),Pantry Staples,10
+121,Green Peas (Canned),Pantry Staples,3
+122,Tuna (Canned),Pantry Staples,19
+123,Peanut Butter,Pantry Staples,7
+124,Jelly (Grape),Pantry Staples,14
+125,Honey,Pantry Staples,2
+126,Maple Syrup,Pantry Staples,11
+127,Ketchup,Pantry Staples,16
+128,Mustard (Yellow),Pantry Staples,8
+129,Mayonnaise,Pantry Staples,20
+130,Soy Sauce,Pantry Staples,5
+131,Hot Sauce,Pantry Staples,12
+132,Worcestershire Sauce,Pantry Staples,4
+133,Salsa,Pantry Staples,17
+134,Vinegar (White),Pantry Staples,9
+135,Apple Cider Vinegar,Pantry Staples,1
+136,Salt,Spices & Seasonings,15
+137,Black Pepper,Spices & Seasonings,6
+138,Garlic Powder,Spices & Seasonings,18
+139,Onion Powder,Spices & Seasonings,13
+140,Paprika,Spices & Seasonings,10
+141,Cumin,Spices & Seasonings,3
+142,Chili Powder,Spices & Seasonings,19
+143,Italian Seasoning,Spices & Seasonings,7
+144,Cinnamon,Spices & Seasonings,14
+145,Oregano,Spices & Seasonings,2
+146,Thyme,Spices & Seasonings,11
+147,Rosemary,Spices & Seasonings,16
+148,Bay Leaves,Spices & Seasonings,8
+149,Red Pepper Flakes,Spices & Seasonings,20
+150,Vanilla Extract,Spices & Seasonings,5
+151,Cheerios,Breakfast & Cereal,12
+152,Corn Flakes,Breakfast & Cereal,4
+153,Frosted Flakes,Breakfast & Cereal,17
+154,Granola,Breakfast & Cereal,9
+155,Oatmeal (Instant),Breakfast & Cereal,1
+156,Oatmeal (Steel Cut),Breakfast & Cereal,15
+157,Pancake Mix,Breakfast & Cereal,6
+158,Waffle Mix,Breakfast & Cereal,18
+159,Syrup (Pancake),Breakfast & Cereal,13
+160,Pop-Tarts,Breakfast & Cereal,10
+161,Breakfast Bars,Breakfast & Cereal,3
+162,Fruit Loops,Breakfast & Cereal,19
+163,Rice Krispies,Breakfast & Cereal,7
+164,Raisin Bran,Breakfast & Cereal,14
+165,Honey Nut Cheerios,Breakfast & Cereal,2
+166,Special K,Breakfast & Cereal,11
+167,Cocoa Puffs,Breakfast & Cereal,16
+168,Lucky Charms,Breakfast & Cereal,8
+169,Cream of Wheat,Breakfast & Cereal,20
+170,Grape-Nuts,Breakfast & Cereal,5
+171,Potato Chips,Snacks,12
+172,Tortilla Chips,Snacks,4
+173,Pretzels,Snacks,17
+174,Popcorn (Microwave),Snacks,9
+175,Crackers (Saltines),Snacks,1
+176,Crackers (Ritz),Snacks,15
+177,Goldfish Crackers,Snacks,6
+178,Graham Crackers,Snacks,18
+179,Trail Mix,Snacks,13
+180,Mixed Nuts,Snacks,10
+181,Almonds,Snacks,3
+182,Peanuts,Snacks,19
+183,Beef Jerky,Snacks,7
+184,Granola Bars,Snacks,14
+185,Rice Cakes,Snacks,2
+186,Cheez-Its,Snacks,11
+187,Doritos,Snacks,16
+188,Cheetos,Snacks,8
+189,Hummus,Snacks,20
+190,Guacamole,Snacks,5
+191,Fruit Snacks,Snacks,12
+192,Dried Mango,Snacks,4
+193,Raisins,Snacks,17
+194,Dark Chocolate Bar,Snacks,9
+195,Milk Chocolate Bar,Snacks,1
+196,Bottled Water,Beverages,15
+197,Sparkling Water,Beverages,6
+198,Orange Juice,Beverages,18
+199,Apple Juice,Beverages,13
+200,Grape Juice,Beverages,10
+201,Cranberry Juice,Beverages,3
+202,Lemonade,Beverages,19
+203,Iced Tea,Beverages,7
+204,Cola,Beverages,14
+205,Diet Cola,Beverages,2
+206,Ginger Ale,Beverages,11
+207,Root Beer,Beverages,16
+208,Sports Drink (Lemon-Lime),Beverages,8
+209,Energy Drink,Beverages,20
+210,Coffee (Ground),Beverages,5
+211,Coffee (Whole Bean),Beverages,12
+212,Green Tea (Bags),Beverages,4
+213,Black Tea (Bags),Beverages,17
+214,Herbal Tea (Chamomile),Beverages,9
+215,Hot Cocoa Mix,Beverages,1
+216,Coconut Water,Beverages,15
+217,Almond Milk (Vanilla),Beverages,6
+218,Protein Shake,Beverages,18
+219,Kombucha,Beverages,13
+220,Tomato Juice,Beverages,10
+221,Frozen Pizza,Frozen Foods,3
+222,Ice Cream (Vanilla),Frozen Foods,19
+223,Ice Cream (Chocolate),Frozen Foods,7
+224,Frozen Vegetables (Mixed),Frozen Foods,14
+225,Frozen Broccoli,Frozen Foods,2
+226,Frozen Peas,Frozen Foods,11
+227,Frozen Corn,Frozen Foods,16
+228,Frozen Berries (Mixed),Frozen Foods,8
+229,Frozen Strawberries,Frozen Foods,20
+230,Frozen Chicken Nuggets,Frozen Foods,5
+231,Frozen Fish Sticks,Frozen Foods,12
+232,Frozen French Fries,Frozen Foods,4
+233,Frozen Waffles,Frozen Foods,17
+234,Frozen Burritos,Frozen Foods,9
+235,Frozen Lasagna,Frozen Foods,1
+236,Frozen Pot Pie,Frozen Foods,15
+237,Frozen Meatballs,Frozen Foods,6
+238,Ice Cream Sandwiches,Frozen Foods,18
+239,Popsicles,Frozen Foods,13
+240,Frozen Spinach,Frozen Foods,10
+241,Frozen Edamame,Frozen Foods,3
+242,Frozen Shrimp,Frozen Foods,19
+243,Frozen Pierogies,Frozen Foods,7
+244,Frozen Dumplings,Frozen Foods,14
+245,Frozen Fruit Bars,Frozen Foods,2
+246,Frozen Garlic Bread,Frozen Foods,11
+247,Frozen Breakfast Sandwiches,Frozen Foods,16
+248,Frozen Mac & Cheese,Frozen Foods,8
+249,Sorbet (Raspberry),Frozen Foods,20
+250,Frozen Hash Browns,Frozen Foods,5
